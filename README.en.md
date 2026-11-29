@@ -2,6 +2,8 @@
 
 **English** | [简体中文](README.md) | [繁體中文](README.zh-TW.md)
 
+**Version:** 1.0
+
 For the complete command syntax, see the [USAGE reference](USAGE.en.md).
 
 A MediaTek MT753x `switch` configuration tool running on a DSA (Distributed Switch Architecture) kernel. It is implemented entirely in user space, with no dependency on any private kernel driver and no kernel modification required.

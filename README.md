@@ -2,6 +2,8 @@
 
 [English](README.en.md) | [繁體中文](README.zh-TW.md) | **简体中文**
 
+**版本：**1.0
+
 完整命令语法见 [命令用法参考 USAGE.md](USAGE.md)。
 
 在 DSA（Distributed Switch Architecture）内核上运行的 MediaTek MT753x `switch` 配置工具，纯用户态实现，不依赖任何私有内核驱动，也无需修改内核。

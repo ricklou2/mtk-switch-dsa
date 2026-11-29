@@ -2,6 +2,8 @@
 
 [English](README.en.md) | [简体中文](README.md) | **繁體中文**
 
+**版本：**1.0
+
 完整命令語法見[命令用法參考 USAGE.md](USAGE.zh-TW.md)。
 
 在 DSA（Distributed Switch Architecture）核心上執行的 MediaTek MT753x `switch` 組態工具，採純使用者空間實作，不依賴任何私有核心驅動，也無需修改核心。
